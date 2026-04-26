@@ -1,0 +1,27 @@
+{
+  "baseURL": "/",
+  "title": "408",
+  "contentDir": "content",
+  "publishDir": "public",
+  "defaultContentLanguage": "zh",
+  "taxonomies": {
+    "tag": "tags",
+    "category": "categories"
+  },
+  "module": {
+    "imports": [
+      {
+        "path": "https://gohugo.net/book-ob.zip?version=1.1"
+      }
+    ]
+  },
+  "params": {
+    "branding": true
+  },
+  "languages": {
+    "zh": {
+      "contentDir": "content.zh",
+      "weight": 2
+    }
+  }
+}

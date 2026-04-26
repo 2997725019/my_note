@@ -1,0 +1,76 @@
+{
+  "projects": [
+    {
+      "id": "开发/后端/JAVA/面向对象",
+      "name": "408",
+      "contents": [
+        {
+          "languageCode": "zh",
+          "contentPath": "开发/后端/JAVA/面向对象",
+          "weight": 1
+        },
+        {
+          "languageCode": "zh",
+          "contentPath": "计算机底层架构",
+          "weight": 2
+        }
+      ],
+      "defaultContentLanguage": "zh",
+      "sitePath": "/",
+      "themeUrl": "https://gohugo.net/book-ob.zip?version=1.1",
+      "themeName": "Obsidian Book",
+      "themeId": "3",
+      "publishConfig": {
+        "method": "netlify",
+        "netlify": {
+          "accessToken": "nfp_GvEQ7MFWvKGM6ZP3Pd7zAfcpi3WAiRqjaaed",
+          "projectId": "76c0c3cc-d83a-42e2-bbd9-e308fb687586"
+        }
+      },
+      "createdAt": 1769422861505,
+      "updatedAt": 1769449094849
+    }
+  ],
+  "buildHistory": [
+    {
+      "projectId": "开发/后端/JAVA/面向对象",
+      "timestamp": 1769449094851,
+      "success": true,
+      "type": "preview",
+      "url": "http://localhost:8090",
+      "previewId": "5agpet"
+    },
+    {
+      "projectId": "开发/后端/JAVA/面向对象",
+      "timestamp": 1769443847846,
+      "success": true,
+      "type": "publish",
+      "publishMethod": "netlify",
+      "url": "https://ruihai.com"
+    },
+    {
+      "projectId": "开发/后端/JAVA/面向对象",
+      "timestamp": 1769443484894,
+      "success": true,
+      "type": "publish",
+      "publishMethod": "netlify",
+      "url": "https://ruihai.com"
+    },
+    {
+      "projectId": "开发/后端/JAVA/面向对象",
+      "timestamp": 1769443253355,
+      "success": true,
+      "type": "publish",
+      "publishMethod": "netlify",
+      "url": "https://ruihai.com"
+    },
+    {
+      "projectId": "开发/后端/JAVA/面向对象",
+      "timestamp": 1769422861506,
+      "success": true,
+      "type": "preview",
+      "url": "http://localhost:8090",
+      "previewId": "gkiyqt"
+    }
+  ]
+}
